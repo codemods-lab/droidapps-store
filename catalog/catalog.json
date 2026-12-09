@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T14:21:23Z",
+  "generatedAt": "2026-12-09T14:25:59Z",
   "store": {
     "name": "DroidApps Store",
     "signingCertSha256": "933cb230c5355557e2d00d833f1cd2d9e669eae855a82f391a14f1bb0599d0d5"
@@ -64,14 +64,14 @@
       "repo": "",
       "iconUrl": "",
       "screenshots": [],
-      "versionName": "1.0.1",
-      "versionCode": 10001,
-      "apkUrl": "https://github.com/codemods-lab/droid-apps/releases/download/spendlens-v1.0.1/spendlens-1.0.1.apk",
-      "sizeBytes": 13771029,
-      "sha256": "88aeb264f06f3fedf8793d2cd90cb58b11818916ab903837d9cb7fc0431043d8",
+      "versionName": "1.1.0",
+      "versionCode": 10100,
+      "apkUrl": "https://github.com/codemods-lab/droid-apps/releases/download/spendlens-v1.1.0/spendlens-1.1.0.apk",
+      "sizeBytes": 16670029,
+      "sha256": "23460d9cb604d1d2b2df889ef2c1410bc8aa0161b48873e835e4994e699dad93",
       "minSdk": 26,
-      "changelog": "- ci: drop setup-android (broken on current runners; SDK is preinstalled)",
-      "releasedAt": "2026-11-10T18:37:14Z"
+      "changelog": "- Redesign UI in Material 3 Expressive, add colour switcher and home-screen widget (#1)\n- Rename UtilDroid to DroidApps Store\n- docs: add wiki-style docs/ (architecture, operations/development, decisions, roadmap)",
+      "releasedAt": "2026-12-09T14:25:46Z"
     },
     {
       "id": "ludo-3d",
